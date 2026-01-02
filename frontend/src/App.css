@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.join-container {
+  width: 300px;
+  margin: 120px auto;
+  text-align: center;
+}
+
+.join-container input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.chat-container {
+  width: 900px;
+  height: 600px;
+  margin: 20px auto;
+  border: 1px solid #ccc;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-header {
+  padding: 10px;
+  background: #0084ff;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
+
+.main {
+  display: flex;
+  flex: 1;
+}
+
+.users {
+  width: 200px;
+  background: #f2f2f2;
+  padding: 10px;
+}
+
+.chat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  background: #e5ddd5;
+}
+
+.msg {
+  margin: 6px 0;
+  max-width: 70%;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+.sent {
+  background: #dcf8c6;
+  margin-left: auto;
+}
+
+.recv {
+  background: white;
+}
+
+.msg img {
+  max-width: 150px;
+  border-radius: 6px;
+}
+
+.input-box {
+  display: flex;
+  padding: 10px;
+}
+
+.input-box input[type="text"],
+.input-box input[type="file"] {
+  flex: 1;
+}
+
+.typing {
+  font-size: 12px;
+  margin-left: 10px;
+}
+
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark .messages {
+  background: #1e1e1e;
+}
